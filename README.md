@@ -1,16 +1,37 @@
-# React + Vite
+🚀 Início das Aulas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto marca o início das aulas práticas utilizando React + Vite, com foco na construção de aplicações modernas, rápidas e organizadas.
 
-Currently, two official plugins are available:
+Durante o desenvolvimento, serão abordados conceitos fundamentais como:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Estrutura de componentes
 
-## React Compiler
+Props e estado
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Organização de pastas
 
-## Expanding the ESLint configuration
+Boas práticas de código
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Padronização com ESLint
+
+Performance e otimização
+
+O objetivo é criar uma base sólida para desenvolvimento Front-End profissional.
+
+✅ Boas Práticas
+
+Para manter o projeto organizado e escalável, siga estas boas práticas:
+
+📁 Organizar componentes em pastas separadas
+
+🧱 Criar componentes reutilizáveis
+
+🧹 Manter o código limpo e bem indentado
+
+🏷️ Usar nomes claros e descritivos
+
+🔍 Evitar código duplicado
+
+📌 Manter dependências sempre atualizadas
+
+🧪 Testar alterações antes de subir para o repositório
